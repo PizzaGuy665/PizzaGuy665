@@ -7,6 +7,9 @@ Here are some ideas to get you started:
 
 - 🔭 I’m currently working on projects in Unity. 
 -->
+
+I'm knowledgable in Knowledgable in Java, C#, Powershell, Unity, and Unreal Engine
+
 Game Jam Project: https://github.com/TheMiteyZ/game_thing
 
 Cybersecurity Class Project: https://github.com/PizzaGuy665/ufocyber
